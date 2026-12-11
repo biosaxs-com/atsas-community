@@ -13,6 +13,7 @@ Discuss with other users and developers. Report issues and share Tips&Tricks in 
  - [Wiki](#wiki)
 
 ## News
+ - December 2026: Release of ATSAS-4.2.0
  - May 2026: Release of ATSAS-4.1.4
  - December 2025: Release of ATSAS-4.1.3
  - September 2025: Release of ATSAS-4.1.2
@@ -26,6 +27,14 @@ Discuss with other users and developers. Report issues and share Tips&Tricks in 
 
 
 ## Releases
+### ATSAS-4.2.0
+ATSAS-4.2.0 has been released on December 11th, 2026. See the
+[What's New in 4.2.0](https://biosaxs-com.github.io/atsas/4.2.0/) for an overview of changes.
+
+> [!IMPORTANT]
+> As of ATSAS-4.2.0, setting or updating the `ATSAS` environment variable is not required anymore. Please see the [Installation instructions](https://biosaxs-com.github.io/atsas/4.2.0/install/#configuring-the-environment) for details.
+ 
+
 ### ATSAS-4.1.4
 ATSAS-4.1.4 has been released on May 22nd, 2026. See the
 [What's New in 4.1.4](https://biosaxs-com.github.io/atsas/4.1.4/) for an overview of changes.
